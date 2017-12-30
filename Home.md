@@ -3,7 +3,7 @@
 
 ## How to Download
 
-Go to https://github.com/DJFLuFFy-vs-joe/Flashback-HD-ini-Builder/releases/tag/V1 
+Go to https://github.com/DJFLuFFy-vs-joe/Flashback-HD-ini-Builder/releases/
 And Download the .zip file
 
 ***
