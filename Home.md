@@ -3,12 +3,8 @@
 
 ## How to Download
 
-Go to the main Github page of this project https://github.com/DJFLuFFy-vs-joe/Flashback-HD-ini-Builder
-Click on the version you want, _i recommend the latest version_ 
-
-And then click on the download button
-
- ![](https://i.gyazo.com/86d015ae8da5e5805658c6e3f7b5cf27.png)
+Go to https://github.com/DJFLuFFy-vs-joe/Flashback-HD-ini-Builder/releases/tag/V1 
+And Download the .zip file
 
 ***
 
